@@ -17,6 +17,8 @@ Today I build SaaS platforms with React, Next.js and TypeScript, and mobile apps
 
 **Open to** freelance projects and remote full-time roles (LATAM · US).
 
+Outside code: daily calisthenics, a reading habit, and a second brain in Obsidian + Anki — discipline I bring to every project.
+
 ### Experience
 
 - **Freelance** — Frontend, Mobile & Applied AI · *Oct 2026 – now*
