@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="TERÁN · From design to deploy">
+  <defs>
+    <clipPath id="c"><rect width="1280" height="120" rx="20"/></clipPath>
+    <style>.sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="120" fill="#0C1A28"/>
+    <polygon points="1080,0 1150,0 1070,120 1000,120" fill="#14767A" opacity="0.12"/>
+    <polygon points="1160,0 1170,0 1090,120 1080,120" fill="#14767A" opacity="0.6"/>
+  </g>
+  <g transform="translate(56 30) scale(0.25)">
+    <polygon points="0,8 158,8 158,238 116,192 116,62 50,62" fill="#F3F0E8"/>
+    <polygon points="174,8 332,8 282,62 174,62" fill="#14767A"/>
+    <polygon points="174,72 216,72 216,192 174,238" fill="#F3F0E8"/>
+  </g>
+  <g class="sans">
+    <text x="164" y="58" font-size="24" font-weight="700" fill="#F3F0E8" letter-spacing="4">TERÁN</text>
+    <text x="164" y="86" font-size="16" fill="#8FA3B3">From design to deploy <tspan fill="#2FB5B9">→</tspan></text>
+    <text x="960" y="68" text-anchor="end" font-size="16" fill="#8FA3B3">carlosteran.vercel.app</text>
+  </g>
+</svg>

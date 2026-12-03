@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="370" viewBox="0 0 1280 370" role="img" aria-labelledby="t d">
+  <title id="t">Applied AI roadmap</title>
+  <desc id="d">Done: private RAG with evaluation for a SaaS client. Building: RAG over Peruvian university regulations. Planned: SUNAT hard PDFs, hybrid search with LLM-as-judge, local model benchmark, labor-law agent, n8n + RAG + WhatsApp assistant for an SME.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#F3F0E8" opacity="0.07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1280" height="370" rx="24"/></clipPath>
+    <style>
+      .sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+      .pulse{animation:pulse 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+      @keyframes pulse{0%,100%{opacity:.9;transform:scale(1)}50%{opacity:0;transform:scale(1.9)}}
+      .flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-14}}
+      @media (prefers-reduced-motion:reduce){.pulse,.flow{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="370" fill="#0C1A28"/>
+    <rect width="1280" height="370" fill="url(#dots)"/>
+    <rect x="0" y="0" width="6" height="370" fill="#14767A"/>
+  </g>
+
+  <g class="sans">
+    <text x="56" y="62" font-size="14" font-weight="700" fill="#2FB5B9" letter-spacing="2">APPLIED AI ROADMAP</text>
+    <text x="56" y="98" font-size="30" font-weight="700" fill="#F3F0E8">One public AI project a month, measured with real numbers</text>
+    <text x="56" y="128" font-size="16" fill="#8FA3B3">Each one ships with a README with metrics, a technical write-up and an updated playbook.</text>
+  </g>
+
+  <!-- track -->
+  <line x1="130" y1="210" x2="300" y2="210" stroke="#14767A" stroke-width="4"/>
+  <line class="flow" x1="300" y1="210" x2="470" y2="210" stroke="#2FB5B9" stroke-width="4"/>
+  <line x1="470" y1="210" x2="1150" y2="210" stroke="#1E3A4C" stroke-width="4"/>
+
+  <g class="sans" text-anchor="middle">
+    <!-- 0 done -->
+    <g transform="translate(130 210)">
+      <circle r="20" fill="#14767A"/>
+      <path d="M-8,0 L-2,6 L9,-6" fill="none" stroke="#F3F0E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text y="-36" font-size="12" font-weight="700" fill="#2FB5B9" letter-spacing="1.5">DONE · PRIVATE</text>
+      <text y="52" font-size="15" font-weight="700" fill="#F3F0E8">RAG with evaluation</text>
+      <text y="74" font-size="13" fill="#8FA3B3">for a SaaS client</text>
+      <text y="94" font-size="13" fill="#8FA3B3">local LLM + reranker</text>
+    </g>
+    <!-- 1 building -->
+    <g transform="translate(300 210)">
+      <circle class="pulse" r="20" fill="#2FB5B9"/>
+      <circle r="20" fill="#0C1A28" stroke="#2FB5B9" stroke-width="4"/>
+      <text y="6" font-size="17" font-weight="700" fill="#2FB5B9">01</text>
+      <text y="-36" font-size="12" font-weight="700" fill="#2FB5B9" letter-spacing="1.5">BUILDING</text>
+      <text y="52" font-size="15" font-weight="700" fill="#F3F0E8">University regulations</text>
+      <text y="74" font-size="13" fill="#8FA3B3">RAG · Ley 30220, SUNEDU</text>
+      <text y="94" font-size="13" fill="#8FA3B3">eval + stability runs</text>
+    </g>
+    <!-- planned -->
+    <g transform="translate(470 210)">
+      <circle r="18" fill="#0C1A28" stroke="#1E3A4C" stroke-width="3"/>
+      <text y="6" font-size="15" font-weight="700" fill="#8FA3B3">02</text>
+      <text y="-36" font-size="12" font-weight="700" fill="#8FA3B3" letter-spacing="1.5">NEXT</text>
+      <text y="52" font-size="15" font-weight="700" fill="#F3F0E8">Hard PDFs · SUNAT</text>
+      <text y="74" font-size="13" fill="#8FA3B3">tables &amp; OCR</text>
+    </g>
+    <g transform="translate(640 210)">
+      <circle r="18" fill="#0C1A28" stroke="#1E3A4C" stroke-width="3"/>
+      <text y="6" font-size="15" font-weight="700" fill="#8FA3B3">03</text>
+      <text y="52" font-size="15" font-weight="700" fill="#F3F0E8">Hybrid search</text>
+      <text y="74" font-size="13" fill="#8FA3B3">+ LLM-as-judge</text>
+    </g>
+    <g transform="translate(810 210)">
+      <circle r="18" fill="#0C1A28" stroke="#1E3A4C" stroke-width="3"/>
+      <text y="6" font-size="15" font-weight="700" fill="#8FA3B3">04</text>
+      <text y="52" font-size="15" font-weight="700" fill="#F3F0E8">Local models</text>
+      <text y="74" font-size="13" fill="#8FA3B3">benchmark</text>
+    </g>
+    <g transform="translate(980 210)">
+      <circle r="18" fill="#0C1A28" stroke="#1E3A4C" stroke-width="3"/>
+      <text y="6" font-size="15" font-weight="700" fill="#8FA3B3">05</text>
+      <text y="52" font-size="15" font-weight="700" fill="#F3F0E8">Labor-law agent</text>
+      <text y="74" font-size="13" fill="#8FA3B3">tools · CTS, bonuses</text>
+    </g>
+    <g transform="translate(1150 210)">
+      <circle r="18" fill="#0C1A28" stroke="#1E3A4C" stroke-width="3"/>
+      <text y="6" font-size="15" font-weight="700" fill="#8FA3B3">06</text>
+      <text y="52" font-size="15" font-weight="700" fill="#F3F0E8">SME assistant</text>
+      <text y="74" font-size="13" fill="#8FA3B3">n8n + RAG + WhatsApp</text>
+    </g>
+  </g>
+  <g class="sans">
+    <text x="1224" y="342" text-anchor="end" font-size="13" fill="#8FA3B3">Updated as each project ships <tspan fill="#2FB5B9">→</tspan></text>
+  </g>
+</svg>
