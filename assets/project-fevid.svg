@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="340" viewBox="0 0 620 340" role="img" aria-label="FEVID S.A.C. — Web · 2024. Company website with catalog and direct quotes, plus an internal inventory system. Stack: Astro, TypeScript, JavaScript, CSS.">
+<title>FEVID S.A.C. — Web · 2024. Company website with catalog and direct quotes, plus an internal inventory system. Stack: Astro, TypeScript, JavaScript, CSS.</title>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#F3F0E8" opacity="0.07"/></pattern>
+<clipPath id="clip"><rect width="620" height="340" rx="22"/></clipPath>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+</defs>
+<g clip-path="url(#clip)"><rect width="620" height="340" fill="#0C1A28"/><rect width="620" height="340" fill="url(#dots)"/></g>
+<rect x="0.75" y="0.75" width="618.5" height="338.5" rx="21.5" fill="none" stroke="#1E3A4C" stroke-width="1.5"/>
+<rect x="0" y="0" width="6" height="340" fill="#14767A" clip-path="url(#clip)"/>
+<text x="36" y="50" font-size="14" fill="#8FA3B3" font-weight="700" letter-spacing="2">WEB · 2024</text>
+<rect x="435" y="30" width="149" height="28" rx="14" fill="none" stroke="#2FB5B9" stroke-width="1.5"/>
+<text x="510" y="49" font-size="13" fill="#2FB5B9" font-weight="700" text-anchor="middle" letter-spacing="1">IN PRODUCTION</text>
+<text x="36" y="98" font-size="32" fill="#F3F0E8" font-weight="700">FEVID S.A.C.</text>
+<text x="36" y="130" font-size="17" fill="#2FB5B9" font-weight="700">Design &amp; development</text>
+<text x="36" y="166" font-size="19" fill="#8FA3B3">Company website with catalog and direct quotes, plus</text>
+<text x="36" y="193" font-size="19" fill="#8FA3B3">an internal inventory system.</text>
+<rect x="36" y="248" width="64" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="68" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">Astro</text>
+<rect x="110" y="248" width="104" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="162" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">TypeScript</text>
+<rect x="223" y="248" width="104" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="275" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">JavaScript</text>
+<rect x="337" y="248" width="48" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="361" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">CSS</text>
+</svg>

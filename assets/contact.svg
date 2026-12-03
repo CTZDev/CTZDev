@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-label="Got a project in mind? Reply within 24 business hours, free first conversation, freelance or full-time. Let's talk.">
+<title>Got a project in mind? Reply within 24 business hours, free first conversation, freelance or full-time. Let's talk.</title>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#F3F0E8" opacity="0.07"/></pattern>
+<clipPath id="clip"><rect width="1280" height="280" rx="22"/></clipPath>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+</defs>
+<g clip-path="url(#clip)"><rect width="1280" height="280" fill="#0C1A28"/><rect width="1280" height="280" fill="url(#dots)"/></g>
+<rect x="0.75" y="0.75" width="1278.5" height="278.5" rx="21.5" fill="none" stroke="#1E3A4C" stroke-width="1.5"/>
+<polygon points="980,0 1080,0 840,280 740,280" fill="#14767A" opacity="0.10" clip-path="url(#clip)"/>
+<polygon points="1100,0 1112,0 872,280 860,280" fill="#14767A" opacity="0.55" clip-path="url(#clip)"/>
+<text x="56" y="66" font-size="15" fill="#2FB5B9" font-weight="700" letter-spacing="2">LET'S WORK TOGETHER</text>
+<text x="56" y="120" font-size="44" fill="#F3F0E8" font-weight="700">Got a project in mind?</text>
+<text x="56" y="168" font-size="20" fill="#8FA3B3">Tell me what you need and I'll come back with a clear plan.</text>
+<circle cx="65" cy="218" r="9" fill="#14767A"/>
+<path d="M61,218 l3,3 l6,-6" fill="none" stroke="#F3F0E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82" y="224" font-size="17" fill="#F3F0E8">Reply within 24 business hours</text>
+<circle cx="401.3" cy="218" r="9" fill="#14767A"/>
+<path d="M397.3,218 l3,3 l6,-6" fill="none" stroke="#F3F0E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="418.3" y="224" font-size="17" fill="#F3F0E8">Free first conversation</text>
+<circle cx="674.53" cy="218" r="9" fill="#14767A"/>
+<path d="M670.53,218 l3,3 l6,-6" fill="none" stroke="#F3F0E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="691.53" y="224" font-size="17" fill="#F3F0E8">Freelance or full-time</text>
+<rect x="980" y="104" width="230" height="60" rx="30" fill="#14767A"/>
+<text x="1095" y="141" font-size="21" fill="#F3F0E8" font-weight="700" text-anchor="middle">Let's talk  →</text>
+</svg>

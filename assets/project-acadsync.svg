@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="340" viewBox="0 0 620 340" role="img" aria-label="Acad Sync — Web · 2025. SaaS that automates Microsoft Teams classes and their recordings for universities. Stack: React 19, TypeScript, Vite, Tailwind CSS, TanStack Query.">
+<title>Acad Sync — Web · 2025. SaaS that automates Microsoft Teams classes and their recordings for universities. Stack: React 19, TypeScript, Vite, Tailwind CSS, TanStack Query.</title>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#F3F0E8" opacity="0.07"/></pattern>
+<clipPath id="clip"><rect width="620" height="340" rx="22"/></clipPath>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+</defs>
+<g clip-path="url(#clip)"><rect width="620" height="340" fill="#0C1A28"/><rect width="620" height="340" fill="url(#dots)"/></g>
+<rect x="0.75" y="0.75" width="618.5" height="338.5" rx="21.5" fill="none" stroke="#1E3A4C" stroke-width="1.5"/>
+<rect x="0" y="0" width="6" height="340" fill="#14767A" clip-path="url(#clip)"/>
+<text x="36" y="50" font-size="14" fill="#8FA3B3" font-weight="700" letter-spacing="2">WEB · 2025</text>
+<rect x="444" y="30" width="140" height="28" rx="14" fill="none" stroke="#8FA3B3" stroke-width="1.5"/>
+<text x="514" y="49" font-size="13" fill="#8FA3B3" font-weight="700" text-anchor="middle" letter-spacing="1">CONFIDENTIAL</text>
+<text x="36" y="98" font-size="32" fill="#F3F0E8" font-weight="700">Acad Sync</text>
+<text x="36" y="130" font-size="17" fill="#2FB5B9" font-weight="700">UX/UI design &amp; web panel</text>
+<text x="36" y="166" font-size="19" fill="#8FA3B3">SaaS that automates Microsoft Teams classes and their</text>
+<text x="36" y="193" font-size="19" fill="#8FA3B3">recordings for universities.</text>
+<rect x="36" y="248" width="88" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="80" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">React 19</text>
+<rect x="134" y="248" width="104" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="185" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">TypeScript</text>
+<rect x="247" y="248" width="56" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="275" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">Vite</text>
+<rect x="313" y="248" width="119" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="373" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">Tailwind CSS</text>
+<rect x="442" y="248" width="135" height="32" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="510" y="269" font-size="15" fill="#F3F0E8" text-anchor="middle">TanStack Query</text>
+</svg>

@@ -53,14 +53,21 @@
 
   <!-- Headline -->
   <g class="sans">
-    <text class="rise" x="72" y="200" font-size="22" font-weight="600" fill="#8FA3B3" letter-spacing="3">CARLOS TERÁN · CTZDEV</text>
-    <text class="rise d1" x="72" y="258" font-size="50" font-weight="700" fill="#F3F0E8">Frontend &amp; Mobile Developer</text>
-    <text class="rise d2" x="72" y="318" font-size="50" font-weight="700" fill="#F3F0E8">building <tspan fill="#2FB5B9">Applied AI</tspan> for business</text>
-    <text class="rise d3" x="72" y="372" font-size="22" fill="#8FA3B3">From design to deploy <tspan fill="#2FB5B9">→</tspan>   ·   Chimbote, Peru</text>
+    <text x="72" y="200" font-size="22" font-weight="600" fill="#8FA3B3" letter-spacing="3">CARLOS TERÁN · PERU</text>
+    <text x="72" y="258" font-size="50" font-weight="700" fill="#F3F0E8">Frontend &amp; Mobile Developer</text>
+    <text x="72" y="318" font-size="50" font-weight="700" fill="#F3F0E8">building <tspan fill="#2FB5B9">Applied AI</tspan> for business</text>
+    <text x="72" y="372" font-size="22" fill="#8FA3B3">From design to deploy <tspan fill="#2FB5B9">→</tspan>   ·   Frontend · Mobile · UI/UX · Applied AI</text>
+  </g>
+
+  <!-- availability pill -->
+  <g class="sans">
+    <rect x="900" y="40" width="316" height="38" rx="19" fill="#14767A" fill-opacity="0.18" stroke="#2FB5B9" stroke-width="1.5"/>
+    <circle class="pulse" cx="924" cy="59" r="5" fill="#2FB5B9"/>
+    <text x="940" y="64" font-size="14" font-weight="700" fill="#F3F0E8" letter-spacing="1.5">AVAILABLE FOR NEW PROJECTS</text>
   </g>
 
   <!-- Now building card -->
-  <g class="sans" transform="translate(900 96)">
+  <g class="sans" transform="translate(900 108)">
     <rect width="316" height="210" rx="16" fill="#0C1A28" stroke="#14767A" stroke-width="1.5"/>
     <circle class="pulse" cx="28" cy="34" r="6" fill="#2FB5B9"/>
     <text x="46" y="40" font-size="15" font-weight="700" fill="#2FB5B9" letter-spacing="1.5">NOW BUILDING</text>

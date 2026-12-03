@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="How I can help: business websites; dashboards and web systems; mobile apps; applied AI for your product (RAG chat, n8n automations, local or cloud AI).">
+<title>How I can help: business websites; dashboards and web systems; mobile apps; applied AI for your product (RAG chat, n8n automations, local or cloud AI).</title>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#F3F0E8" opacity="0.07"/></pattern>
+<clipPath id="clip"><rect width="1280" height="320" rx="22"/></clipPath>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+</defs>
+<g clip-path="url(#clip)"><rect width="1280" height="320" fill="#0C1A28"/><rect width="1280" height="320" fill="url(#dots)"/></g>
+<rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="21.5" fill="none" stroke="#1E3A4C" stroke-width="1.5"/>
+<text x="48" y="58" font-size="15" fill="#2FB5B9" font-weight="700" letter-spacing="2">HOW I CAN HELP</text>
+<text x="48" y="98" font-size="30" fill="#F3F0E8" font-weight="700">From the first sketch to production</text>
+<rect x="48" y="130" width="279" height="156" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="70" y="168" font-size="15" fill="#2FB5B9" font-weight="700" letter-spacing="1">01</text>
+<text x="70" y="198" font-size="18.5" fill="#F3F0E8" font-weight="700">Business websites</text>
+<text x="70" y="226" font-size="15.5" fill="#8FA3B3">Fast, clear sites that turn</text>
+<text x="70" y="248" font-size="15.5" fill="#8FA3B3">visits into clients.</text>
+<rect x="347" y="130" width="279" height="156" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="369" y="168" font-size="15" fill="#2FB5B9" font-weight="700" letter-spacing="1">02</text>
+<text x="369" y="198" font-size="18.5" fill="#F3F0E8" font-weight="700">Dashboards &amp; web systems</text>
+<text x="369" y="226" font-size="15.5" fill="#8FA3B3">Internal tools and SaaS</text>
+<text x="369" y="248" font-size="15.5" fill="#8FA3B3">panels on top of your APIs.</text>
+<rect x="646" y="130" width="279" height="156" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="668" y="168" font-size="15" fill="#2FB5B9" font-weight="700" letter-spacing="1">03</text>
+<text x="668" y="198" font-size="18.5" fill="#F3F0E8" font-weight="700">Mobile apps</text>
+<text x="668" y="226" font-size="15.5" fill="#8FA3B3">iOS &amp; Android apps that work</text>
+<text x="668" y="248" font-size="15.5" fill="#8FA3B3">even when signal drops.</text>
+<rect x="945" y="130" width="279" height="156" rx="16" fill="#13293A" stroke="#1E3A4C"/>
+<text x="967" y="168" font-size="15" fill="#2FB5B9" font-weight="700" letter-spacing="1">04</text>
+<text x="967" y="198" font-size="18.5" fill="#F3F0E8" font-weight="700">Applied AI for your product</text>
+<text x="967" y="226" font-size="15.5" fill="#8FA3B3">RAG chat, n8n automations,</text>
+<text x="967" y="248" font-size="15.5" fill="#8FA3B3">local or cloud AI.</text>
+</svg>
