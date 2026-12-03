@@ -21,13 +21,15 @@ Outside code: daily calisthenics, a reading habit, and a second brain in Obsidia
 
 ### Experience
 
-- **Freelance** — Frontend, Mobile & Applied AI · *Oct 2026 – now*
+- **Freelance** — Frontend, Mobile & Applied AI · *Oct 2026 – now*<br>
+  Web, mobile and AI solutions for businesses, from diagnosis to deploy.
 - **AIOTRONIC LATAM** — Flutter Mobile Developer · *2026*<br>
   Real-time IoT platform for community alarms: React web panel + Flutter app with Socket.IO.
-- **BTECH** — Semi-Senior Frontend Lead · *2024 – 2025*<br>
-  Led the frontend of 3 multi-tenant SaaS platforms (React, Next.js, TypeScript) and React Native/Expo apps. Built a RAG with evaluation over internal documents.
+- **BTECH** — Frontend Lead · *2024 – 2025*<br>
+  Led the frontend of 3 multi-tenant SaaS platforms (React, Next.js, TypeScript) and React Native/Expo apps.
+  Built a RAG with evaluation over internal documents.
 - **FEVID S.A.C.** — Full Stack Developer · *2022 – 2024*<br>
-  Website, product catalog and inventory system — still in production.
+  Website (Astro), product catalog and inventory system — still in production.
 
 Projects, screenshots and case studies → **[carlosteran.vercel.app](https://carlosteran.vercel.app)**
 
@@ -41,6 +43,8 @@ One public AI project a month, each shipped with a README that shows real evalua
 - [ ] **Building:** RAG over Peruvian university regulations (Ley 30220, SUNEDU) — public, with its results
 - [ ] Next: hard PDFs from SUNAT · hybrid search + LLM-as-judge · local model benchmark · labor-law agent · n8n + WhatsApp assistant for a small business
 
+<sub><i>This list keeps growing — I add new projects as I learn, so there's always something being built here.</i></sub>
+
 ### Stack
 
 <p>
@@ -48,6 +52,7 @@ One public AI project a month, each shipped with a README that shows real evalua
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="32" alt="Next.js" title="Next.js" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" alt="TypeScript" title="TypeScript" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" width="32" alt="Astro" title="Astro" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="32" alt="Vue.js" title="Vue.js" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="32" alt="Flutter" title="Flutter" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="32" alt="Dart" title="Dart" />&nbsp;
