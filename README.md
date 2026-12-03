@@ -1,5 +1,5 @@
 <a href="https://carlosteran.vercel.app">
-  <img src="./assets/banner.svg" width="100%" alt="TERÁN · Carlos Terán — Frontend & Mobile Developer building Applied AI for business. From design to deploy. Available for projects." />
+  <img src="./assets/banner.svg" width="100%" alt="TERÁN · Carlos Terán — Frontend & Mobile Developer building Applied AI for business. From design to deploy." />
 </a>
 
 <p align="center">
@@ -9,59 +9,60 @@
   <a href="./CV-Carlos-Teran.pdf"><b>Download CV</b></a>
 </p>
 
-<p align="center">
-  I take products <b>from a Figma design to production</b> — clear interfaces, maintainable code,<br>
-  and AI where it truly adds value. Based in Peru, working with teams in LATAM and the US.
+### Hi, I'm Carlos.
+
+I'm a frontend and mobile developer from Peru with 5+ years taking products **from a Figma file to production**. I started in UX/UI, designing the screens I later built — and that's still how I work: understand the problem first, design for the person who uses it, then ship code that's easy to maintain.
+
+Today I build SaaS platforms with React, Next.js and TypeScript, and mobile apps with Flutter and React Native. My focus now is **applied AI for business**: RAG systems evaluated with real numbers, AI agents and n8n automations — used only where they add measurable value.
+
+**Open to** freelance projects and remote full-time roles (LATAM · US).
+
+### Experience
+
+- **Freelance** — Frontend, Mobile & Applied AI · *Oct 2026 – now*
+- **AIOTRONIC LATAM** — Flutter Mobile Developer · *2026*<br>
+  Real-time IoT platform for community alarms: React web panel + Flutter app with Socket.IO.
+- **BTECH** — Semi-Senior Frontend Lead · *2024 – 2025*<br>
+  Led the frontend of 3 multi-tenant SaaS platforms (React, Next.js, TypeScript) and React Native/Expo apps. Built a RAG with evaluation over internal documents.
+- **FEVID S.A.C.** — Full Stack Developer · *2022 – 2024*<br>
+  Website, product catalog and inventory system — still in production.
+
+Projects, screenshots and case studies → **[carlosteran.vercel.app](https://carlosteran.vercel.app)**
+
+<sub><i>Most of my professional work lives in private repositories due to client confidentiality. I'm happy to walk you through my role and the solutions I've built in an interview.</i></sub>
+
+### Now
+
+One public AI project a month, each shipped with a README that shows real evaluation numbers.
+
+- [x] RAG with evaluation for a SaaS client *(private)* — local LLM, reranker, manually labeled verdicts
+- [ ] **Building:** RAG over Peruvian university regulations (Ley 30220, SUNEDU) — public, with its results
+- [ ] Next: hard PDFs from SUNAT · hybrid search + LLM-as-judge · local model benchmark · labor-law agent · n8n + WhatsApp assistant for a small business
+
+### Stack
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" alt="React" title="React" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="32" alt="Next.js" title="Next.js" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" alt="TypeScript" title="TypeScript" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" width="32" alt="Astro" title="Astro" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="32" alt="Flutter" title="Flutter" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="32" alt="Dart" title="Dart" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="32" alt="React Native / Expo" title="React Native / Expo" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" alt="Python" title="Python" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" width="32" alt="Ollama" title="Ollama" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" width="32" alt="n8n" title="n8n" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" alt="Node.js" title="Node.js" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="32" alt="Firebase" title="Firebase" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="32" alt="Figma" title="Figma" />
 </p>
 
-<img src="./assets/metrics.svg" width="100%" alt="5+ years building software · 3+ multi-tenant SaaS platforms (frontend lead) · 42+ technologies · 4 fronts: web, mobile, IoT, AI" />
+<sub>Also: RAG · embeddings · rerankers · LLM evaluation · AI agents · Power BI · SQL · Git & GitHub Actions</sub>
 
-<a href="https://carlosteran.vercel.app">
-  <img src="./assets/selected-work.svg" width="100%" alt="Selected work: AIOTRONIC IoT (2026, web & mobile, real-time alarms); Financeplus (2026, mobile, own product, budgeting app); Acad Sync (2025, confidential SaaS automating Microsoft Teams classes for universities); Lab Booking (2025, confidential virtual lab booking); FEVID S.A.C. (2024, website, catalog and inventory system, in production). Plus 6 more projects on my portfolio." />
-</a>
+---
 
-<p align="center"><sub><i>Most of my professional work lives in private repositories due to client confidentiality — my real activity shows in my contribution graph, and I'm happy to walk you through it in an interview.</i></sub></p>
+<p align="center"><b>Have a project in mind or a role to fill?</b> Write me at <a href="mailto:carlos.teran.az@gmail.com">carlos.teran.az@gmail.com</a> — I reply within 24 business hours.</p>
 
-<img src="./assets/roadmap.svg" width="100%" alt="Applied AI roadmap: done (private) RAG with evaluation; building 01 RAG over Peruvian university regulations; next 02 SUNAT hard PDFs; 03 hybrid search + LLM-as-judge; 04 local models benchmark; 05 labor-law agent; 06 n8n + RAG + WhatsApp SME assistant." />
-
-<br>
-
-<p align="center"><sub><b>WEB &nbsp;·&nbsp; MOBILE &nbsp;·&nbsp; APPLIED AI &nbsp;·&nbsp; DATA &nbsp;·&nbsp; DESIGN</b></sub></p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" alt="React" title="React" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" alt="Next.js" title="Next.js" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" alt="TypeScript" title="TypeScript" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" width="40" alt="Astro" title="Astro" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" alt="Tailwind CSS" title="Tailwind CSS" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="40" alt="Flutter" title="Flutter" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="40" alt="Dart" title="Dart" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" alt="React Native" title="React Native" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="40" alt="Expo" title="Expo" />
-</p>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" alt="Python" title="Python" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" width="40" alt="Ollama" title="Ollama" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" width="40" alt="n8n" title="n8n" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js" title="Node.js" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="40" alt="Firebase" title="Firebase" />&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="40" alt="Power BI" title="Power BI" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40" alt="Figma" title="Figma" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" alt="Git" title="Git" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=CTZDev&hide_border=true&background=0C1A28&stroke=1E3A4C&ring=14767A&fire=2FB5B9&currStreakNum=F3F0E8&sideNums=F3F0E8&currStreakLabel=2FB5B9&sideLabels=8FA3B3&dates=8FA3B3" width="70%" alt="GitHub contribution streak" />
-</p>
-
-<a href="https://carlosteran.vercel.app">
-  <img src="./assets/contact.svg" width="100%" alt="Got a project in mind? Reply within 24 business hours, free first call, freelance or full-time. Let's talk." />
-</a>
-
-<p align="center"><sub>© 2026 TERÁN · From design to deploy</sub></p>
+<p align="center"><sub>TERÁN · From design to deploy</sub></p>
