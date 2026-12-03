@@ -1,68 +1,67 @@
 <a href="https://carlosteran.vercel.app">
-  <img src="./assets/banner.svg" width="100%" alt="TERÁN · Carlos Terán — Frontend & Mobile Developer building Applied AI for business. From design to deploy. Available for new projects. Now building: RAG over Peruvian university regulations." />
+  <img src="./assets/banner.svg" width="100%" alt="TERÁN · Carlos Terán — Frontend & Mobile Developer building Applied AI for business. From design to deploy. Available for projects." />
 </a>
 
 <p align="center">
-  <a href="https://carlosteran.vercel.app"><img src="https://img.shields.io/badge/Portfolio-carlosteran.vercel.app-14767A?style=for-the-badge&logo=vercel&logoColor=F3F0E8&labelColor=0C1A28" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ctzdev/"><img src="https://img.shields.io/badge/LinkedIn-in%2Fctzdev-14767A?style=for-the-badge&logo=linkedin&logoColor=F3F0E8&labelColor=0C1A28" alt="LinkedIn" /></a>
-  <a href="mailto:carlos.teran.az@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-14767A?style=for-the-badge&logo=gmail&logoColor=F3F0E8&labelColor=0C1A28" alt="Email" /></a>
-  <a href="./CV-Carlos-Teran.pdf"><img src="https://img.shields.io/badge/Download%20CV-PDF%20%C2%B7%20ES-2FB5B9?style=for-the-badge&logo=adobeacrobatreader&logoColor=F3F0E8&labelColor=0C1A28" alt="Download CV (PDF, Spanish)" /></a>
+  <a href="https://carlosteran.vercel.app"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ctzdev/"><b>LinkedIn</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:carlos.teran.az@gmail.com"><b>Email</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="./CV-Carlos-Teran.pdf"><b>Download CV</b></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=2FB5B9&center=true&vCenter=true&width=760&lines=From+Figma+to+production%3A+design+to+deploy;SaaS+platforms+with+React%2C+Next.js+%26+TypeScript;Mobile+apps+with+Flutter+and+React+Native;RAG+systems+evaluated+with+real+numbers;AI+agents+%26+n8n+automations+for+businesses" alt="What I build" />
+  I take products <b>from a Figma design to production</b> — clear interfaces, maintainable code,<br>
+  and AI where it truly adds value. Based in Peru, working with teams in LATAM and the US.
 </p>
-
-## About me
-
-I take products **from a Figma design to production**: clear interfaces, maintainable code, and AI where it truly adds value. I started in UX/UI, designing what I later built — today I lead frontend for SaaS platforms, ship Flutter apps all the way to Google Play, and build applied AI for businesses.
-
-> *"My strength is what users see and touch."*
-
-**What you can expect:** 🔒 security from day one · 👤 built for the people who use it · 📶 works even when the signal drops · ✅ delivered documented and tested.
 
 <img src="./assets/metrics.svg" width="100%" alt="5+ years building software · 3+ multi-tenant SaaS platforms (frontend lead) · 42+ technologies · 4 fronts: web, mobile, IoT, AI" />
 
-> [!NOTE]
-> Most of my professional work lives in **private repositories** due to client confidentiality. My real activity shows in my contribution graph, and I'm happy to walk you through my role and the solutions I've built in an interview.
+<a href="https://carlosteran.vercel.app">
+  <img src="./assets/selected-work.svg" width="100%" alt="Selected work: AIOTRONIC IoT (2026, web & mobile, real-time alarms); Financeplus (2026, mobile, own product, budgeting app); Acad Sync (2025, confidential SaaS automating Microsoft Teams classes for universities); Lab Booking (2025, confidential virtual lab booking); FEVID S.A.C. (2024, website, catalog and inventory system, in production). Plus 6 more projects on my portfolio." />
+</a>
 
-## Selected work
-
-<a href="https://carlosteran.vercel.app"><img src="./assets/selected-work.svg" width="100%" alt="Selected work: AIOTRONIC IoT (2026, web & mobile, real-time alarms); Financeplus (2026, mobile, own product, budgeting app); Acad Sync (2025, confidential SaaS automating Microsoft Teams classes for universities); Lab Booking (2025, confidential virtual lab booking); FEVID S.A.C. (2024, website, catalog and inventory system, in production). Plus 6 more projects on my portfolio." /></a>
-
-## What I'm building now
+<p align="center"><sub><i>Most of my professional work lives in private repositories due to client confidentiality — my real activity shows in my contribution graph, and I'm happy to walk you through it in an interview.</i></sub></p>
 
 <img src="./assets/roadmap.svg" width="100%" alt="Applied AI roadmap: done (private) RAG with evaluation; building 01 RAG over Peruvian university regulations; next 02 SUNAT hard PDFs; 03 hybrid search + LLM-as-judge; 04 local models benchmark; 05 labor-law agent; 06 n8n + RAG + WhatsApp SME assistant." />
 
-**🔍 RAG over Peruvian university regulations** · `coming soon` — question answering over Ley 30220 and SUNEDU rules, built **evaluation-first**: embeddings → reranker → local LLM (Ollama), scored with manually labeled verdicts ✅ ⚠️ ❌ and stability across repeated runs. Results will be published with the repository.
+<br>
 
-<!-- When published: link the project name to https://github.com/CTZDev/REPO and add the headline metric. -->
-
-## Experience
-
-| When | Role | Impact |
-|---|---|---|
-| **Oct 2026 – now** | **Freelance** · Frontend, Mobile & Applied AI | Web, mobile and AI solutions for companies, from diagnosis to deploy |
-| **2026** | **Flutter Mobile Developer** · AIOTRONIC LATAM | Real-time IoT platform for community alarms: React web panel + Flutter app for Android & iOS, with Socket.IO |
-| **2024 – 2025** | **Semi-Senior Frontend Lead** · BTECH | Led frontend for **3 multi-tenant SaaS platforms** (React, Next.js, TypeScript) and React Native/Expo apps; built a RAG with evaluation |
-| **2022 – 2024** | **Full Stack Developer** · FEVID S.A.C. | Digitalized an industrial company's operation: website, inventory system and Power BI dashboards — still in production |
-
-<img src="./assets/services.svg" width="100%" alt="How I can help: business websites; dashboards and web systems; mobile apps; applied AI for your product (RAG chat, n8n automations, local or cloud AI)." />
-
-<img src="./assets/process.svg" width="100%" alt="How I work: 1 Let's talk, 2 Clear proposal, 3 Build with visible progress, 4 Delivery and support." />
-
-<img src="./assets/stack.svg" width="100%" alt="Tech stack. Web: React, Next.js, TypeScript, Astro, Tailwind CSS, TanStack Query, Zustand. Mobile: Flutter, Dart, React Native, Expo, offline-first. Applied AI: Python, Ollama, RAG, embeddings, rerankers, LLM evaluation, AI agents, n8n. Backend & data: Node.js, NestJS, PostgreSQL, Redis, Supabase, Firebase, Socket.IO, SQL, Power BI. Quality & DevOps: Vitest, Zod, automated testing, GitHub Actions, Docker, Vercel, Git. Design: Figma, UX/UI, prototyping." />
-
-## Activity
+<p align="center"><sub><b>WEB &nbsp;·&nbsp; MOBILE &nbsp;·&nbsp; APPLIED AI &nbsp;·&nbsp; DATA &nbsp;·&nbsp; DESIGN</b></sub></p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CTZDev&hide_border=true&background=0C1A28&stroke=1E3A4C&ring=14767A&fire=2FB5B9&currStreakNum=F3F0E8&sideNums=F3F0E8&currStreakLabel=2FB5B9&sideLabels=8FA3B3&dates=8FA3B3&card_width=820" width="100%" alt="GitHub contribution streak" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" alt="React" title="React" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" alt="Next.js" title="Next.js" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" alt="TypeScript" title="TypeScript" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" width="40" alt="Astro" title="Astro" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" alt="Tailwind CSS" title="Tailwind CSS" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="40" alt="Flutter" title="Flutter" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="40" alt="Dart" title="Dart" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" alt="React Native" title="React Native" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="40" alt="Expo" title="Expo" />
+</p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" alt="Python" title="Python" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" width="40" alt="Ollama" title="Ollama" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" width="40" alt="n8n" title="n8n" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js" title="Node.js" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="40" alt="Firebase" title="Firebase" />&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="40" alt="Power BI" title="Power BI" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40" alt="Figma" title="Figma" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" alt="Git" title="Git" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=CTZDev&hide_border=true&background=0C1A28&stroke=1E3A4C&ring=14767A&fire=2FB5B9&currStreakNum=F3F0E8&sideNums=F3F0E8&currStreakLabel=2FB5B9&sideLabels=8FA3B3&dates=8FA3B3" width="70%" alt="GitHub contribution streak" />
 </p>
 
 <a href="https://carlosteran.vercel.app">
-  <img src="./assets/contact.svg" width="100%" alt="Got a project in mind? Reply within 24 business hours, free first conversation, freelance or full-time. Let's talk." />
+  <img src="./assets/contact.svg" width="100%" alt="Got a project in mind? Reply within 24 business hours, free first call, freelance or full-time. Let's talk." />
 </a>
 
-<img src="./assets/footer.svg" width="100%" alt="TERÁN · From design to deploy · carlosteran.vercel.app" />
-
-<p align="center"><sub>Last edited: December 3, 2026</sub></p>
+<p align="center"><sub>© 2026 TERÁN · From design to deploy</sub></p>

@@ -1,81 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="t d">
-  <title id="t">Carlos Terán · CTZDev — Frontend &amp; Mobile Developer · Applied AI for Business</title>
-  <desc id="d">TERÁN banner. From design to deploy. Currently building a RAG over Peruvian university regulations.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0C1A28"/>
-      <stop offset="1" stop-color="#10293B"/>
-    </linearGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.6" fill="#F3F0E8" opacity="0.10"/>
-    </pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
-    </linearGradient>
-    <mask id="dotmask"><rect x="560" y="0" width="720" height="440" fill="url(#fade)"/></mask>
-    <clipPath id="card"><rect width="1280" height="440" rx="24"/></clipPath>
-    <style>
-      .sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
-      .pulse{animation:pulse 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
-      @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
-      .rise{animation:rise .9s ease-out both}
-      .d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
-      @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-      @media (prefers-reduced-motion:reduce){.pulse,.rise{animation:none}}
-    </style>
-  </defs>
-
-  <g clip-path="url(#card)">
-    <rect width="1280" height="440" fill="url(#bg)"/>
-    <rect width="1280" height="440" fill="url(#dots)" mask="url(#dotmask)"/>
-    <!-- diagonal brand stripe -->
-    <polygon points="900,0 1010,0 690,440 580,440" fill="#14767A" opacity="0.10"/>
-    <polygon points="1030,0 1044,0 724,440 710,440" fill="#14767A" opacity="0.55"/>
-    <rect x="0" y="434" width="1280" height="6" fill="#14767A"/>
-  </g>
-
-  <!-- TERÁN lockup -->
-  <g transform="translate(72 58) scale(0.36)">
-    <polygon points="0,8 158,8 158,238 116,192 116,62 50,62" fill="#F3F0E8"/>
-    <polygon points="174,8 332,8 282,62 174,62" fill="#14767A"/>
-    <polygon points="174,72 216,72 216,192 174,238" fill="#F3F0E8"/>
-    <g fill="#F3F0E8">
-      <rect x="408" y="63" width="148" height="15"/><rect x="468" y="78" width="28" height="105"/>
-      <rect x="595" y="63" width="27" height="120"/><rect x="595" y="63" width="97" height="15"/>
-      <rect x="622" y="115" width="63" height="14"/><rect x="595" y="168" width="101" height="15"/>
-      <path fill-rule="evenodd" d="M745,63 H808 C834,63 854,79 854,98 C854,116 840,130 823,134 L863,183 H831 L772,122 V183 H745 Z M772,78 V122 H795 C811,122 824,111 824,99 C824,87 811,78 795,78 Z"/>
-      <polygon points="892,183 962,63 1028,183 998,183 957,110 914,183"/>
-      <polygon points="1069,183 1069,63 1078,63 1170,140 1170,63 1190,63 1190,183 1180,183 1088,107 1088,183"/>
-    </g>
-    <polygon points="932,34 994,0 994,23 932,58" fill="#14767A"/>
-  </g>
-
-  <!-- Headline -->
-  <g class="sans">
-    <text x="72" y="200" font-size="22" font-weight="600" fill="#8FA3B3" letter-spacing="3">CARLOS TERÁN · PERU</text>
-    <text x="72" y="258" font-size="50" font-weight="700" fill="#F3F0E8">Frontend &amp; Mobile Developer</text>
-    <text x="72" y="318" font-size="50" font-weight="700" fill="#F3F0E8">building <tspan fill="#2FB5B9">Applied AI</tspan> for business</text>
-    <text x="72" y="372" font-size="22" fill="#8FA3B3">From design to deploy <tspan fill="#2FB5B9">→</tspan>   ·   Frontend · Mobile · UI/UX · Applied AI</text>
-  </g>
-
-  <!-- availability pill -->
-  <g class="sans">
-    <rect x="900" y="40" width="316" height="38" rx="19" fill="#14767A" fill-opacity="0.18" stroke="#2FB5B9" stroke-width="1.5"/>
-    <circle class="pulse" cx="924" cy="59" r="5" fill="#2FB5B9"/>
-    <text x="940" y="64" font-size="14" font-weight="700" fill="#F3F0E8" letter-spacing="1.5">AVAILABLE FOR NEW PROJECTS</text>
-  </g>
-
-  <!-- Now building card -->
-  <g class="sans" transform="translate(900 108)">
-    <rect width="316" height="210" rx="16" fill="#0C1A28" stroke="#14767A" stroke-width="1.5"/>
-    <circle class="pulse" cx="28" cy="34" r="6" fill="#2FB5B9"/>
-    <text x="46" y="40" font-size="15" font-weight="700" fill="#2FB5B9" letter-spacing="1.5">NOW BUILDING</text>
-    <text x="24" y="80" font-size="20" font-weight="700" fill="#F3F0E8">RAG over Peruvian</text>
-    <text x="24" y="106" font-size="20" font-weight="700" fill="#F3F0E8">university regulations</text>
-    <text x="24" y="138" font-size="14" fill="#8FA3B3">Embeddings · Reranker · Local LLM</text>
-    <text x="24" y="160" font-size="14" fill="#8FA3B3">Evaluated with real numbers</text>
-    <rect x="24" y="178" width="268" height="6" rx="3" fill="#1E3A4C"/>
-    <rect x="24" y="178" width="40" height="6" rx="3" fill="#14767A"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="TERÁN · Carlos Terán — Frontend &amp; Mobile Developer building Applied AI for business. From design to deploy. Available for projects.">
+<title>TERÁN · Carlos Terán — Frontend &amp; Mobile Developer building Applied AI for business. From design to deploy. Available for projects.</title>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#F3F0E8" opacity="0.07"/></pattern>
+<clipPath id="clip"><rect width="1280" height="420" rx="22"/></clipPath>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.pulse{animation:pulse 2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.in{animation:in .9s cubic-bezier(.2,.7,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.in,.grow{transform-box:fill-box}.grow{transform-origin:left center;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.pulse,.in,.grow{animation:none}}
+.pL,.pT,.pR,.acc,.wm{transform-box:fill-box}
+.pL{animation:fromL .9s cubic-bezier(.2,.7,.2,1) both}
+.pT{animation:fromR .9s .15s cubic-bezier(.2,.7,.2,1) both}
+.pR{animation:fromB .9s .3s cubic-bezier(.2,.7,.2,1) both}
+.wm{animation:fade 1s .45s ease-out both}
+.acc{animation:drop .7s .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fromL{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+@keyframes fromR{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes fromB{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes drop{from{opacity:0;transform:translate(10px,-14px)}to{opacity:1;transform:none}}
+.sweep{animation:sweep 7s 1.5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(0)}45%,100%{transform:translateX(2300px)}}
+@media (prefers-reduced-motion:reduce){.pL,.pT,.pR,.wm,.acc,.sweep{animation:none}}</style>
+</defs>
+<g clip-path="url(#clip)"><rect width="1280" height="420" fill="#0C1A28"/><rect width="1280" height="420" fill="url(#dots)"/></g>
+<rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="21.5" fill="none" stroke="#1E3A4C" stroke-width="1.5"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1A28"/><stop offset="1" stop-color="#10293B"/></linearGradient><linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2FB5B9" stop-opacity="0"/><stop offset=".5" stop-color="#2FB5B9" stop-opacity=".22"/><stop offset="1" stop-color="#2FB5B9" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#clip)"><rect width="1280" height="420" fill="url(#bg)"/><rect width="1280" height="420" fill="url(#dots)" opacity=".8"/><polygon points="930,0 1040,0 760,420 650,420" fill="#14767A" opacity=".10"/><polygon points="1060,0 1074,0 794,420 780,420" fill="#14767A" opacity=".55"/><g transform="skewX(-30)"><rect class="sweep" x="-700" y="0" width="260" height="420" fill="url(#shine)"/></g><rect class="grow" x="0" y="415" width="1280" height="5" fill="#14767A"/></g>
+<g transform="translate(80 62) scale(0.4)"><polygon class="pL" points="0,8 158,8 158,238 116,192 116,62 50,62" fill="#F3F0E8"/><polygon class="pT" points="174,8 332,8 282,62 174,62" fill="#14767A"/><polygon class="pR" points="174,72 216,72 216,192 174,238" fill="#F3F0E8"/><g class="wm"><g fill="#F3F0E8"><rect x="408" y="63" width="148" height="15"/><rect x="468" y="78" width="28" height="105"/><rect x="595" y="63" width="27" height="120"/><rect x="595" y="63" width="97" height="15"/><rect x="622" y="115" width="63" height="14"/><rect x="595" y="168" width="101" height="15"/><path fill-rule="evenodd" d="M745,63 H808 C834,63 854,79 854,98 C854,116 840,130 823,134 L863,183 H831 L772,122 V183 H745 Z M772,78 V122 H795 C811,122 824,111 824,99 C824,87 811,78 795,78 Z"/><polygon points="892,183 962,63 1028,183 998,183 957,110 914,183"/><polygon points="1069,183 1069,63 1078,63 1170,140 1170,63 1190,63 1190,183 1180,183 1088,107 1088,183"/></g><polygon class="acc" points="932,34 994,0 994,23 932,58" fill="#14767A"/></g></g>
+<g class="in" style="animation-delay:0.90s"><text x="80" y="212" font-size="20" fill="#8FA3B3" font-weight="700" letter-spacing="4">CARLOS TERÁN</text></g>
+<g class="in" style="animation-delay:1.05s"><text x="80" y="268" font-size="50" fill="#F3F0E8" font-weight="700">Frontend &amp; Mobile Developer</text></g>
+<g class="in" style="animation-delay:1.20s"><text x="80" y="328" font-size="50" font-weight="700" fill="#F3F0E8">building <tspan fill="#2FB5B9">Applied AI</tspan> for business</text></g>
+<g class="in" style="animation-delay:1.35s"><text x="80" y="374" font-size="20" fill="#8FA3B3">From design to deploy <tspan fill="#2FB5B9">→</tspan></text></g>
+<g class="in" style="animation-delay:1.50s"><rect x="938" y="62" width="278" height="36" rx="18" fill="#14767A" fill-opacity=".18" stroke="#2FB5B9" stroke-width="1.3"/><circle class="pulse" cx="960" cy="80" r="5" fill="#2FB5B9"/><text x="976" y="85" font-size="13.5" fill="#F3F0E8" font-weight="700" letter-spacing="1.6">AVAILABLE FOR PROJECTS</text></g>
 </svg>

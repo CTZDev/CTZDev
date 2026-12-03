@@ -12,7 +12,9 @@
       @keyframes pulse{0%,100%{opacity:.9;transform:scale(1)}50%{opacity:0;transform:scale(1.9)}}
       .flow{stroke-dasharray:6 8;animation:flow 1.2s linear infinite}
       @keyframes flow{to{stroke-dashoffset:-14}}
-      @media (prefers-reduced-motion:reduce){.pulse,.flow{animation:none}}
+      .grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.4s .3s cubic-bezier(.2,.7,.2,1) both}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .in{animation:in .9s cubic-bezier(.2,.7,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+      @media (prefers-reduced-motion:reduce){.pulse,.flow,.grow,.in{animation:none}}
     </style>
   </defs>
   <g clip-path="url(#card)">
@@ -21,18 +23,18 @@
     <rect x="0" y="0" width="6" height="370" fill="#14767A"/>
   </g>
 
-  <g class="sans">
+  <g class="sans in">
     <text x="56" y="62" font-size="14" font-weight="700" fill="#2FB5B9" letter-spacing="2">APPLIED AI ROADMAP</text>
     <text x="56" y="98" font-size="30" font-weight="700" fill="#F3F0E8">One public AI project a month, measured with real numbers</text>
     <text x="56" y="128" font-size="16" fill="#8FA3B3">Each one ships with a README with metrics, a technical write-up and an updated playbook.</text>
   </g>
 
   <!-- track -->
-  <line x1="130" y1="210" x2="300" y2="210" stroke="#14767A" stroke-width="4"/>
+  <line class="grow" x1="130" y1="210" x2="300" y2="210" stroke="#14767A" stroke-width="4"/>
   <line class="flow" x1="300" y1="210" x2="470" y2="210" stroke="#2FB5B9" stroke-width="4"/>
   <line x1="470" y1="210" x2="1150" y2="210" stroke="#1E3A4C" stroke-width="4"/>
 
-  <g class="sans" text-anchor="middle">
+  <g class="sans in" text-anchor="middle" style="animation-delay:.35s">
     <!-- 0 done -->
     <g transform="translate(130 210)">
       <circle r="20" fill="#14767A"/>
