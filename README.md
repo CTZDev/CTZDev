@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://carlosteran.vercel.app"><img src="https://img.shields.io/badge/Portfolio-carlosteran.vercel.app-14767A?style=for-the-badge&logo=vercel&logoColor=F3F0E8&labelColor=0C1A28" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-14767A?style=for-the-badge&logo=linkedin&logoColor=F3F0E8&labelColor=0C1A28" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ctzdev/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-14767A?style=for-the-badge&logo=linkedin&logoColor=F3F0E8&labelColor=0C1A28" alt="LinkedIn" /></a>
   <a href="https://gitlab.com/CTZDev"><img src="https://img.shields.io/badge/GitLab-CTZDev-14767A?style=for-the-badge&logo=gitlab&logoColor=F3F0E8&labelColor=0C1A28" alt="GitLab" /></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20freelance-2FB5B9?style=for-the-badge&labelColor=0C1A28" alt="Open to freelance" />
 </p>
