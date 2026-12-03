@@ -26,20 +26,9 @@ I take products **from a Figma design to production**: clear interfaces, maintai
 > [!NOTE]
 > Most of my professional work lives in **private repositories** due to client confidentiality. My real activity shows in my contribution graph, and I'm happy to walk you through my role and the solutions I've built in an interview.
 
-## Featured projects
+## Selected work
 
-<p align="center">
-  <a href="https://carlosteran.vercel.app"><img src="./assets/project-aiotronic.svg" width="49%" alt="AIOTRONIC IoT — Web & Mobile, 2026. Web platform and mobile app to monitor and control community alarms in real time. React 19, Flutter, Dart, Socket.IO, Tailwind CSS." /></a>
-  <a href="https://carlosteran.vercel.app"><img src="./assets/project-financeplus.svg" width="49%" alt="Financeplus — Mobile, 2026, own product. Personal budgeting app that turns every paycheck into a plan. Flutter, Dart." /></a>
-</p>
-<p align="center">
-  <a href="https://carlosteran.vercel.app"><img src="./assets/project-acadsync.svg" width="49%" alt="Acad Sync — Web, 2025, confidential. SaaS that automates Microsoft Teams classes and their recordings for universities. React 19, TypeScript, Vite, Tailwind CSS, TanStack Query." /></a>
-  <a href="https://carlosteran.vercel.app"><img src="./assets/project-labs.svg" width="49%" alt="Lab Booking — Web, 2025, confidential. Web system to book virtual labs across multiple institutions. React 19, TypeScript, Vite, React Query, Zod." /></a>
-</p>
-<p align="center">
-  <a href="https://carlosteran.vercel.app"><img src="./assets/project-fevid.svg" width="49%" alt="FEVID S.A.C. — Web, 2024, in production. Company website with catalog and direct quotes, plus an internal inventory system. Astro, TypeScript, JavaScript, CSS." /></a>
-  <a href="https://carlosteran.vercel.app"><img src="./assets/project-more.svg" width="49%" alt="6 more projects: Momenta, Daily Brief, Trademind, WorkTransit, CertiSalud and this portfolio. See all on my portfolio." /></a>
-</p>
+<a href="https://carlosteran.vercel.app"><img src="./assets/selected-work.svg" width="100%" alt="Selected work: AIOTRONIC IoT (2026, web & mobile, real-time alarms); Financeplus (2026, mobile, own product, budgeting app); Acad Sync (2025, confidential SaaS automating Microsoft Teams classes for universities); Lab Booking (2025, confidential virtual lab booking); FEVID S.A.C. (2024, website, catalog and inventory system, in production). Plus 6 more projects on my portfolio." /></a>
 
 ## What I'm building now
 
