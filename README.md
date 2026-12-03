@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/ctzdev/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-14767A?style=for-the-badge&logo=linkedin&logoColor=F3F0E8&labelColor=0C1A28" alt="LinkedIn" /></a>
   <a href="https://gitlab.com/CTZDev"><img src="https://img.shields.io/badge/GitLab-CTZDev-14767A?style=for-the-badge&logo=gitlab&logoColor=F3F0E8&labelColor=0C1A28" alt="GitLab" /></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20freelance-2FB5B9?style=for-the-badge&labelColor=0C1A28" alt="Open to freelance" />
+  <a href="https://github.com/CTZDev/CTZDev/blob/main/CV-Carlos-Teran.pdf"><img src="https://img.shields.io/badge/Download%20CV-PDF%20%C2%B7%20ES-14767A?style=for-the-badge&logo=adobeacrobatreader&logoColor=F3F0E8&labelColor=0C1A28" alt="Download CV (PDF, Spanish)" /></a>
 </p>
 
 <p align="center">
