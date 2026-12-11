@@ -40,7 +40,7 @@ Projects, screenshots and case studies → **[carlosteran.vercel.app](https://ca
 One public AI project a month, each shipped with a README that shows real evaluation numbers.
 
 - [x] RAG with evaluation for a SaaS client *(private)* — local LLM, reranker, manually labeled verdicts
-- [ ] **Building:** RAG over Peruvian university regulations (Ley 30220, SUNEDU) — public, with its results
+- [x] **Building:** RAG over Peruvian university regulations (Ley 30220, SUNEDU) — public, with its results
 - [ ] Next: hard PDFs from SUNAT · hybrid search + LLM-as-judge · local model benchmark · labor-law agent · n8n + WhatsApp assistant for a small business
 
 <sub><i>This list keeps growing — I add new projects as I learn, so there's always something being built here.</i></sub>
