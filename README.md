@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://carlosteran.vercel.app"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/ctzdev/"><b>LinkedIn</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/carlosteranz/"><b>LinkedIn</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:carlos.teran.az@gmail.com"><b>Email</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="./CV-Carlos-Teran.pdf"><b>Download CV</b></a>
 </p>
